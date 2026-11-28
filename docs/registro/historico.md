@@ -2,6 +2,12 @@
 
 Entradas mais novas no topo. Formato e regras em [`README.md`](README.md#como-registrar-uma-mudança-vale-para-codex-e-claude).
 
+## 2026-11-28 — Agenda de 30/11 a 05/12
+- Quem: Claude
+- Onde: branch `claude/project-thread-v5iq0g` (PR) — aguardando aprovação do Vinícius.
+- O que mudou: agenda da semana de segunda 30/11 a sábado 05/12, na ordem enviada pelo Vinícius (`weekStart: '2026-11-29'`; domingo 29/11 sem lista, aparece "a confirmar"). "INOVAR" (segunda a sexta) virou o novo cadastro `inovar` ("Laboratório Inovar", Coleta de exames, foto do card de Exames Laboratoriais, `inactive`). Thalinne, Rodrigo e Milena Carvalho (segunda 30/11; Milena também na quinta 03/12) ficaram de fora por não terem cadastro. Nomes casados com o cadastro: Ilka → Ilka Gominho, Robson → Robson Oliveira, Karina → Karina Hirose, Viviane → Vivianne Araújo, Renata → Renata Filgueira, Flora → Flora Carolina (sexta), Carolina → Carolline Carvalho (sábado, como nas semanas anteriores), Samuel → MT. Samuel Caetano, Edilma → Edilma Carvalho. No hero: Ilka (30/11), Robson e Louise (01/12), Alexandre (02 e 03/12), Louise (04/12); no sábado 05/12 aparecem os próximos. `heroDoctorIds` não mudou.
+- Arquivos: `app/agenda/schedule.ts`, `app/agenda/agenda-professionals.ts`.
+
 ## 2026-11-14 — Agenda de 16 a 22/11
 - Quem: Claude
 - Onde: branch `claude/project-thread-344bbo` (PR) — aguardando aprovação do Vinícius.
