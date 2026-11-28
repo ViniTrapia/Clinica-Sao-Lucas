@@ -9,24 +9,22 @@ export type Schedule = {
   closedDays?: string[];
 };
 
-// Semana enviada pelo usuário em 14/11/2026 (segunda 16/11 a domingo 22/11).
-// Começa na segunda porque a lista vai até o domingo 22/11 (Joceane); o domingo 15/11 não teve atendimento.
-// Terça veio escrita como "17/08" na lista; foi lida como 17/11.
-// Sexta 20/11 é feriado. Thaline, Rodrigo e Milena (segunda 16/11; Milena também na quinta 19/11)
-// ainda não têm cadastro; ficam de fora até chegarem foto e área.
+// Semana enviada pelo usuário em 28/11/2026 (segunda 30/11 a sábado 05/12; domingo 29/11 sem lista).
+// "INOVAR" (segunda a sexta) é o Laboratório Inovar, cadastrado como `inovar`.
+// Thalinne, Rodrigo e Milena Carvalho (segunda 30/11; Milena também na quinta 03/12) ainda não têm
+// cadastro; ficam de fora até chegarem foto e área.
 // O futuro /admin poderá fornecer este mesmo formato, sem alterar o componente.
 export const weeklySchedule: Schedule = {
-  weekStart: '2026-11-16',
+  weekStart: '2026-11-29',
   status: 'confirmed',
   appointments: {
-    '2026-11-16': ['ariane-matos', 'giselle-skarlet', 'ilka-gominho'],
-    '2026-11-17': ['louise-torres', 'giselle-skarlet', 'itala-freire', 'ermita-galdina', 'maria-paula', 'caio-alves', 'mamografia'],
-    '2026-11-18': ['alexandre-torres', 'giselle-skarlet', 'silvania-melo', 'ludmila-magalhaes', 'eduardo-bastos'],
-    '2026-11-19': ['alexandre-torres', 'ariane-matos', 'giselle-skarlet', 'maria-paula', 'itala-freire', 'ademy-landim'],
-    '2026-11-21': ['carolline-carvalho', 'ludmila-magalhaes', 'silvania-melo', 'giselle-skarlet', 'samuel-caetano', 'louise-torres', 'joceane-ramos'],
-    '2026-11-22': ['joceane-ramos'],
+    '2026-11-30': ['ilka-gominho', 'ariane-matos', 'giselle-skarlet', 'inovar'],
+    '2026-12-01': ['robson-oliveira', 'louise-torres', 'giselle-skarlet', 'itala-freire', 'maria-paula', 'ermita-galdina', 'inovar'],
+    '2026-12-02': ['karina-hirose', 'alexandre-torres', 'giselle-skarlet', 'silvania-melo', 'ludmila-magalhaes', 'inovar'],
+    '2026-12-03': ['alexandre-torres', 'vivianne-araujo', 'ariane-matos', 'maria-paula', 'itala-freire', 'inovar'],
+    '2026-12-04': ['louise-torres', 'edilma-carvalho', 'flora-carolina', 'ludmila-magalhaes', 'silvania-melo', 'giselle-skarlet', 'maria-paula', 'inovar'],
+    '2026-12-05': ['renata-filgueira', 'carolline-carvalho', 'ludmila-magalhaes', 'silvania-melo', 'giselle-skarlet', 'samuel-caetano'],
   },
-  closedDays: ['2026-11-20'],
 };
 
 export function getWeekDays(schedule: Schedule, professionals: Professional[]) {

@@ -1069,5 +1069,7 @@ export const agendaProfessionals: Professional[] = [
   { "id": "espirometria", "name": "Espirometria", "photo": "/profissionais/agenda/espirometria.webp", "inactive": true },
   { "id": "exames-laboratoriais", "name": "Exames Laboratoriais", "photo": "/profissionais/agenda/exames-laboratoriais.webp", "inactive": true },
   { "id": "mamografia", "name": "Mamografia", "photo": "/profissionais/agenda/mamografia.webp", "inactive": true },
-  { "id": "vacine", "name": "Vacine", "photo": "/profissionais/agenda/vacine.webp", "inactive": true }
+  { "id": "vacine", "name": "Vacine", "photo": "/profissionais/agenda/vacine.webp", "inactive": true },
+  // Laboratório parceiro (seção Laboratório do site); entra na agenda como "INOVAR" a partir de 30/11/2026.
+  { "id": "inovar", "name": "Laboratório Inovar", "area": "Coleta de exames", "photo": "/profissionais/agenda/exames-laboratoriais.webp", "bio": "Coleta de exames laboratoriais de segunda a sexta, das 7h às 9h, por ordem de chegada.", "inactive": true }
 ];
