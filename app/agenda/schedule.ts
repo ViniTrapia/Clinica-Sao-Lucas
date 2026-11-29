@@ -9,7 +9,7 @@ export type Schedule = {
   closedDays?: string[];
 };
 
-// Semana enviada pelo usuário em 28/11/2026 (segunda 30/11 a sábado 05/12; domingo 29/11 sem lista).
+// Semana enviada pelo usuário em 28/11/2026 (segunda 30/11 a sábado 05/12; domingo 29/11 sem atendimento).
 // "INOVAR" (segunda a sexta) é o Laboratório Inovar, cadastrado como `inovar`.
 // Thalinne, Rodrigo e Milena Carvalho (segunda 30/11; Milena também na quinta 03/12) ainda não têm
 // cadastro; ficam de fora até chegarem foto e área.
@@ -17,6 +17,7 @@ export type Schedule = {
 export const weeklySchedule: Schedule = {
   weekStart: '2026-11-29',
   status: 'confirmed',
+  closedDays: ['2026-11-29'],
   appointments: {
     '2026-11-30': ['ilka-gominho', 'ariane-matos', 'giselle-skarlet', 'inovar'],
     '2026-12-01': ['robson-oliveira', 'louise-torres', 'giselle-skarlet', 'itala-freire', 'maria-paula', 'ermita-galdina', 'inovar'],
