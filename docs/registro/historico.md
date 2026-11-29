@@ -2,6 +2,12 @@
 
 Entradas mais novas no topo. Formato e regras em [`README.md`](README.md#como-registrar-uma-mudança-vale-para-codex-e-claude).
 
+## 2026-11-29 — Correções da verificação do site
+- Quem: Claude
+- Onde: branch `claude/project-thread-n1w0ge` (PR) — aguardando aprovação do Vinícius.
+- O que mudou: (1) o CSP de `index.html` passou a liberar `https://static.cloudflareinsights.com` (script) e `https://cloudflareinsights.com` (envio), para o Cloudflare Web Analytics voltar a registrar visitas; antes o script era bloqueado. (2) Domingo 29/11 entrou em `closedDays` e aparece "Sem atendimento neste dia", como nos domingos das semanas anteriores. (3) Endereços inexistentes passam a responder 404 com a página `public/404.html` (`not_found_handling: "404-page"` no `wrangler.jsonc`); antes abriam a página inicial com status 200. A página 404 usa links absolutos para `clinicasaolucas.app.br`, então também serve na cópia do GitHub Pages.
+- Arquivos: `index.html`, `app/agenda/schedule.ts`, `wrangler.jsonc`, `public/404.html`.
+
 ## 2026-11-28 — Agenda de 30/11 a 05/12
 - Quem: Claude
 - Onde: branch `claude/project-thread-v5iq0g` (PR) — aguardando aprovação do Vinícius.
