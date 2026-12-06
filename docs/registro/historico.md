@@ -2,6 +2,12 @@
 
 Entradas mais novas no topo. Formato e regras em [`README.md`](README.md#como-registrar-uma-mudança-vale-para-codex-e-claude).
 
+## 2026-12-06 — Agenda de 06 a 12/12
+- Quem: Claude
+- Onde: branch `claude/project-thread-4um819` (PR) — aguardando aprovação do Vinícius.
+- O que mudou: agenda da semana de domingo 06/12 a sábado 12/12, na ordem enviada pelo Vinícius (`weekStart: '2026-12-06'`). Terça 08/12 é feriado (`closedDays`). Thaline, Rodrigo e Milena (segunda 07/12; Milena também na quinta 10/12) ficaram de fora por não terem cadastro. Nomes casados com o cadastro: Joceana/Joceane → Joceane Ramos, Gisele → Giselle Skarlet, Silvana → Silvania de Melo, Caroline → Carolline Carvalho, Ítala → Ítala Freire, Bruna → Dra. Bruna Bastos, Fabio → Dr. Fábio Lisandro, Caio → Dr. Caio Alves, Ademy → Dr. Ademy Landim, Ariely → Dra. Arielly Ferraz, Cleobenysson → Dr. Cleobenysson Cruz, Samuel → MT. Samuel Caetano. No hero: Alexandre (09 e 10/12) e Ademy (10/12); de 06 a 08/12 aparecem os próximos; 11 e 12/12 mostram a fachada. `heroDoctorIds` não mudou.
+- Arquivos: `app/agenda/schedule.ts`.
+
 ## 2026-11-29 — Correções da verificação do site
 - Quem: Claude
 - Onde: branch `claude/project-thread-n1w0ge` (PR) — aguardando aprovação do Vinícius.
