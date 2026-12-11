@@ -2,6 +2,12 @@
 
 Entradas mais novas no topo. Formato e regras em [`README.md`](README.md#como-registrar-uma-mudança-vale-para-codex-e-claude).
 
+## 2026-12-11 — Agenda de 14 a 19/12
+- Quem: Claude
+- Onde: branch `claude/project-thread-slwb40` (PR) — aguardando aprovação do Vinícius.
+- O que mudou: agenda da semana de segunda 14/12 a sábado 19/12, na ordem enviada pelo Vinícius (`weekStart: '2026-12-13'`, domingo 13/12 em `closedDays` porque não veio na lista). Thaline, Rodrigo e Milena (segunda 14/12; Milena também na quinta 17/12) ficaram de fora por não terem cadastro. Nomes casados com o cadastro: Gisele → Giselle Skarlet, Silvana → Silvania de Melo, Caroline → Carolline Carvalho, Itala/Ítala → Ítala Freire, Ariely → Dra. Arielly Ferraz, Reinaldo → Dr. Reynaldo Lahitte Martinez, Viviane → Dra. Vivianne Araújo, Dr Alexandre (sábado) → Dr. Alexandre Torres, Mamografia → card Mamografia. No hero: Ilka (14/12), Louise (15/12), Alexandre (16, 17 e 19/12), Luiz Cláudio e Dhiego (17/12); 18/12 mostra a fachada. `heroDoctorIds` não mudou.
+- Arquivos: `app/agenda/schedule.ts`.
+
 ## 2026-12-06 — Agenda de 06 a 12/12
 - Quem: Claude
 - Onde: branch `claude/project-thread-4um819` (PR) — aguardando aprovação do Vinícius.
