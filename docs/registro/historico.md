@@ -2,6 +2,12 @@
 
 Entradas mais novas no topo. Formato e regras em [`README.md`](README.md#como-registrar-uma-mudança-vale-para-codex-e-claude).
 
+## 2026-12-21 — Agenda de 21 a 26/12
+- Quem: Claude
+- Onde: branch `claude/project-thread-yz2puy` (PR) — aguardando aprovação do Vinícius. Inclui o commit da semana 14-19/12 (PR #42, não mergeado).
+- O que mudou: agenda de segunda 21/12 a sábado 26/12, na ordem enviada pelo Vinícius (`weekStart: '2026-12-20'`; domingo 20/12 e sexta 25/12, Natal, em `closedDays`). Milena (quinta 24/12) ficou de fora por não ter cadastro. Nomes casados: Silvinha/Silvana → Silvania de Melo, Fabio → Fábio Lisandro, Layane → Layane Barros, Ermita → Ermita Galdina, Bruna → Bruna Bastos, Alexandre → Alexandre Torres, Carolina → Carolline Carvalho. No hero: Alexandre (21/12) e Ademy (23/12); nos outros dias aparecem os próximos médicos da lista. `heroDoctorIds` não mudou.
+- Arquivos: `app/agenda/schedule.ts`.
+
 ## 2026-12-11 — Agenda de 14 a 19/12
 - Quem: Claude
 - Onde: branch `claude/project-thread-slwb40` (PR) — aguardando aprovação do Vinícius.
