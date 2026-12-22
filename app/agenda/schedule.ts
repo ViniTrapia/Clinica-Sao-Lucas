@@ -9,21 +9,20 @@ export type Schedule = {
   closedDays?: string[];
 };
 
-// Semana enviada pelo usuário em 11/12/2026 (segunda 14/12 a sábado 19/12; domingo 13/12 sem atendimento).
-// Thaline, Rodrigo e Milena (segunda 14/12; Milena também na quinta 17/12) ainda não têm
-// cadastro; ficam de fora até chegarem foto e área.
+// Semana enviada pelo usuário em 21/12/2026 (segunda 21/12 a sábado 26/12; domingo 20/12 não veio
+// na lista e sexta 25/12 é Natal, ambos fechados). Milena (quinta 24/12) ainda não tem cadastro;
+// fica de fora até chegarem foto e área.
 // O futuro /admin poderá fornecer este mesmo formato, sem alterar o componente.
 export const weeklySchedule: Schedule = {
-  weekStart: '2026-12-13',
+  weekStart: '2026-12-20',
   status: 'confirmed',
-  closedDays: ['2026-12-13'],
+  closedDays: ['2026-12-20', '2026-12-25'],
   appointments: {
-    '2026-12-14': ['ariane-matos', 'giselle-skarlet', 'ilka-gominho', 'marcelo-amaral'],
-    '2026-12-15': ['louise-torres', 'giselle-skarlet', 'layane-barros', 'maria-paula', 'itala-freire', 'ermita-galdina'],
-    '2026-12-16': ['alexandre-torres', 'giselle-skarlet', 'silvania-melo', 'ludmila-magalhaes', 'mamografia', 'karina-hirose'],
-    '2026-12-17': ['alexandre-torres', 'ariane-matos', 'giselle-skarlet', 'maria-paula', 'itala-freire', 'arielly-ferraz', 'reynaldo-martinez', 'luiz-claudio', 'dhiego-ramalho', 'vivianne-araujo'],
-    '2026-12-18': ['edilma-carvalho', 'ludmila-magalhaes', 'silvania-melo', 'giselle-skarlet'],
-    '2026-12-19': ['carolline-carvalho', 'ludmila-magalhaes', 'silvania-melo', 'giselle-skarlet', 'eloisa-mello', 'alexandre-torres'],
+    '2026-12-21': ['ariane-matos', 'giselle-skarlet', 'bruna-bastos', 'alexandre-torres', 'joceane-ramos'],
+    '2026-12-22': ['layane-barros', 'giselle-skarlet', 'fabio-lisandro', 'maria-paula', 'itala-freire', 'ermita-galdina', 'joceane-ramos'],
+    '2026-12-23': ['silvania-melo', 'giselle-skarlet', 'ludmila-magalhaes', 'ademy-landim', 'joceane-ramos', 'edilma-carvalho'],
+    '2026-12-24': ['edilma-carvalho', 'itala-freire', 'giselle-skarlet', 'maria-paula', 'ludmila-magalhaes'],
+    '2026-12-26': ['carolline-carvalho', 'joceane-ramos', 'ludmila-magalhaes', 'silvania-melo', 'giselle-skarlet'],
   },
 };
 
