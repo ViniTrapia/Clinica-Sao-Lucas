@@ -9,21 +9,21 @@ export type Schedule = {
   closedDays?: string[];
 };
 
-// Semana enviada pelo usuário em 06/12/2026 (domingo 06/12 a sábado 12/12; terça 08/12 feriado).
-// Thaline, Rodrigo e Milena (segunda 07/12; Milena também na quinta 10/12) ainda não têm
+// Semana enviada pelo usuário em 11/12/2026 (segunda 14/12 a sábado 19/12; domingo 13/12 sem atendimento).
+// Thaline, Rodrigo e Milena (segunda 14/12; Milena também na quinta 17/12) ainda não têm
 // cadastro; ficam de fora até chegarem foto e área.
 // O futuro /admin poderá fornecer este mesmo formato, sem alterar o componente.
 export const weeklySchedule: Schedule = {
-  weekStart: '2026-12-06',
+  weekStart: '2026-12-13',
   status: 'confirmed',
-  closedDays: ['2026-12-08'],
+  closedDays: ['2026-12-13'],
   appointments: {
-    '2026-12-06': ['joceane-ramos'],
-    '2026-12-07': ['ariane-matos', 'giselle-skarlet', 'bruna-bastos', 'joceane-ramos'],
-    '2026-12-09': ['alexandre-torres', 'giselle-skarlet', 'silvania-melo', 'ludmila-magalhaes', 'fabio-lisandro', 'caio-alves'],
-    '2026-12-10': ['alexandre-torres', 'ariane-matos', 'giselle-skarlet', 'maria-paula', 'itala-freire', 'ademy-landim', 'arielly-ferraz'],
-    '2026-12-11': ['edilma-carvalho', 'ludmila-magalhaes', 'silvania-melo', 'giselle-skarlet'],
-    '2026-12-12': ['carolline-carvalho', 'ludmila-magalhaes', 'silvania-melo', 'giselle-skarlet', 'samuel-caetano', 'cleobenysson-cruz'],
+    '2026-12-14': ['ariane-matos', 'giselle-skarlet', 'ilka-gominho', 'marcelo-amaral'],
+    '2026-12-15': ['louise-torres', 'giselle-skarlet', 'layane-barros', 'maria-paula', 'itala-freire', 'ermita-galdina'],
+    '2026-12-16': ['alexandre-torres', 'giselle-skarlet', 'silvania-melo', 'ludmila-magalhaes', 'mamografia', 'karina-hirose'],
+    '2026-12-17': ['alexandre-torres', 'ariane-matos', 'giselle-skarlet', 'maria-paula', 'itala-freire', 'arielly-ferraz', 'reynaldo-martinez', 'luiz-claudio', 'dhiego-ramalho', 'vivianne-araujo'],
+    '2026-12-18': ['edilma-carvalho', 'ludmila-magalhaes', 'silvania-melo', 'giselle-skarlet'],
+    '2026-12-19': ['carolline-carvalho', 'ludmila-magalhaes', 'silvania-melo', 'giselle-skarlet', 'eloisa-mello', 'alexandre-torres'],
   },
 };
 
