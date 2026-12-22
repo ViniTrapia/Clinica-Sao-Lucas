@@ -70,6 +70,10 @@ export const photoFraming: Record<string, PhotoFraming> = {
   '/profissionais/agenda/yara-marques.webp': { scale: 1.000, faceTop: 0.085, x: 0.495, faceY: 0.230, aspect: 0.667 },
   '/profissionais/agenda/thais-thesly.webp': { scale: 1.086, faceTop: 0.096, x: 0.520, faceY: 0.229, aspect: 0.721 },
   '/profissionais/agenda/eduardo-bastos.webp': { scale: 0.900, faceTop: 0.067, x: 0.516, faceY: 0.233, aspect: 0.792, cut: 'right' },
+  // Recortes das artes da TV (22/12/2026): bustos menores, sem a cintura.
+  '/profissionais/agenda/thalline.webp': { scale: 0.930, faceTop: 0.140, x: 0.490, faceY: 0.330, aspect: 1.028, cut: 'both' },
+  '/profissionais/agenda/rodrigo-fonseca.webp': { scale: 0.930, faceTop: 0.067, x: 0.520, faceY: 0.236, aspect: 0.842 },
+  '/profissionais/agenda/milena-carvalho.webp': { scale: 0.930, faceTop: 0.160, x: 0.552, faceY: 0.390, aspect: 1.164, cut: 'both' },
 };
 
 // Enquadramento dos retratos reconstruídos, mantendo os originais como referência.

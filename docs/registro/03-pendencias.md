@@ -13,7 +13,7 @@ Nenhuma pendência desta entrega.
 - **Dados para o SEO local** (relatório de 11/10): se o número (87) 99915-6764 também recebe ligações ou se há telefone fixo (para um link `tel:`) e outras cidades atendidas (`areaServed`). Nada disso foi inventado; o schema em `index.html` só tem o que o site já mostra.
 - **Perfil da Empresa no Google** (decisão do Vinícius em 11/10): por enquanto o site **não** leva ao Google. O endereço da seção Contato deixou de ser link (antes abria uma busca no Maps) e o schema fica sem coordenadas e sem o link do perfil, porque o perfil ainda não está bom. O endereço continua exatamente como está, sem número (a clínica não tem número no momento). Só voltar a pôr link ou coordenadas quando o Vinícius pedir.
 - **Agenda da próxima semana**: a agenda atual vai até sábado 26/12. Aguardar a lista seguinte do Vinícius.
-- **Thalinne, Rodrigo e Milena Carvalho** (agendas de 09/11, 16/11, 19/11, 30/11, 03/12, 07/12, 10/12, 14/12, 17/12 e 24/12): sem cadastro no site. Aguardar nome completo, área e foto do Vinícius antes de cadastrar e colocá-los na agenda.
+- **Thalline, Rodrigo Fonseca e Dra. Milena Carvalho**: cadastrados em 22/12 com foto e área das artes da TV (Furo Humanizado, Psicólogo, Fisioterapeuta). Ainda sem especialidades no painel; Thalline sem sobrenome. Milena já entrou na quinta 24/12; nas próximas listas, Thaline/Thalinne → `thalline`, Rodrigo → `rodrigo-fonseca`, Milena → `milena-carvalho`.
 
 ## Sugestões ainda não pedidas
 

@@ -10,8 +10,7 @@ export type Schedule = {
 };
 
 // Semana enviada pelo usuário em 21/12/2026 (segunda 21/12 a sábado 26/12; domingo 20/12 não veio
-// na lista e sexta 25/12 é Natal, ambos fechados). Milena (quinta 24/12) ainda não tem cadastro;
-// fica de fora até chegarem foto e área.
+// na lista e sexta 25/12 é Natal, ambos fechados). Milena (quinta 24/12) entrou após o cadastro de 22/12.
 // O futuro /admin poderá fornecer este mesmo formato, sem alterar o componente.
 export const weeklySchedule: Schedule = {
   weekStart: '2026-12-20',
@@ -21,7 +20,7 @@ export const weeklySchedule: Schedule = {
     '2026-12-21': ['ariane-matos', 'giselle-skarlet', 'bruna-bastos', 'alexandre-torres', 'joceane-ramos'],
     '2026-12-22': ['layane-barros', 'giselle-skarlet', 'fabio-lisandro', 'maria-paula', 'itala-freire', 'ermita-galdina', 'joceane-ramos'],
     '2026-12-23': ['silvania-melo', 'giselle-skarlet', 'ludmila-magalhaes', 'ademy-landim', 'joceane-ramos', 'edilma-carvalho'],
-    '2026-12-24': ['edilma-carvalho', 'itala-freire', 'giselle-skarlet', 'maria-paula', 'ludmila-magalhaes'],
+    '2026-12-24': ['edilma-carvalho', 'itala-freire', 'giselle-skarlet', 'maria-paula', 'ludmila-magalhaes', 'milena-carvalho'],
     '2026-12-26': ['carolline-carvalho', 'joceane-ramos', 'ludmila-magalhaes', 'silvania-melo', 'giselle-skarlet'],
   },
 };
