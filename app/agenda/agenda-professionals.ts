@@ -1063,6 +1063,28 @@ export const agendaProfessionals: Professional[] = [
     "photo": "/profissionais/agenda/fabio-lisandro.webp",
     "bio": "Cuidado com a saúde do aparelho digestivo, com atenção e acompanhamento próximo."
   },
+  // Cadastrados em 22/12/2026 a partir das artes enviadas pelo Vinícius (só área; sem especialidades ainda).
+  {
+    "id": "thalline",
+    "name": "Thalline",
+    "area": "Furo Humanizado",
+    "photo": "/profissionais/agenda/thalline.webp",
+    "bio": "Furo de orelha humanizado, com cuidado, delicadeza e atenção a cada detalhe."
+  },
+  {
+    "id": "rodrigo-fonseca",
+    "name": "Rodrigo Fonseca",
+    "area": "Psicólogo",
+    "photo": "/profissionais/agenda/rodrigo-fonseca.webp",
+    "bio": "Escuta psicológica acolhedora para cuidar da saúde emocional."
+  },
+  {
+    "id": "milena-carvalho",
+    "name": "Dra. Milena Carvalho",
+    "area": "Fisioterapeuta",
+    "photo": "/profissionais/agenda/milena-carvalho.webp",
+    "bio": "Fisioterapia com acompanhamento próximo para recuperar movimento e bem-estar."
+  },
   // Exames e serviços (artes enviadas em 17/10/2026): ficam no cadastro para entrar na agenda quando constarem
   // numa lista semanal; `inactive` os mantém fora da área de profissionais.
   { "id": "eletroencefalograma", "name": "Eletroencefalograma", "photo": "/profissionais/agenda/eletroencefalograma.webp", "inactive": true },

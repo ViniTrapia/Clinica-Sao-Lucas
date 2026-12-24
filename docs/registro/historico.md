@@ -2,6 +2,12 @@
 
 Entradas mais novas no topo. Formato e regras em [`README.md`](README.md#como-registrar-uma-mudança-vale-para-codex-e-claude).
 
+## 2026-12-22 — Cadastro de Thalline, Rodrigo Fonseca e Dra. Milena Carvalho
+- Quem: Claude
+- Onde: branch `claude/project-thread-ugpeqq` (PR) — aguardando aprovação do Vinícius. Saiu do branch da agenda 21-26/12 (PR #43) e inclui esse commit.
+- O que mudou: três profissionais novos no cadastro, ativos na área de profissionais, com foto recortada das artes da TV enviadas pelo Vinícius (fundo azul removido com rembg `birefnet-portrait`; a arte é pequena, então as fotos têm cerca de 300 px). Áreas: Thalline — Furo Humanizado; Rodrigo Fonseca — Psicólogo; Dra. Milena Carvalho — Fisioterapeuta. Bio curta escrita a partir da área. Milena entrou na quinta 24/12 da agenda.
+- Arquivos: `app/agenda/agenda-professionals.ts`, `app/agenda/photo-framing.ts`, `app/agenda/schedule.ts`, `public/profissionais/agenda/{thalline,rodrigo-fonseca,milena-carvalho}.webp`.
+
 ## 2026-12-21 — Agenda de 21 a 26/12
 - Quem: Claude
 - Onde: branch `claude/project-thread-yz2puy` (PR) — aguardando aprovação do Vinícius. Inclui o commit da semana 14-19/12 (PR #42, não mergeado).
