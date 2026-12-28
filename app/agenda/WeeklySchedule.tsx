@@ -53,7 +53,7 @@ export function WeeklySchedule({ professionals, schedule = weeklySchedule }: { p
     <div className="weekly-intro"><div className="section-label"><span>02 / ATENDIMENTOS</span></div>
     <div className="section-heading"><h2 id="weekly-title">Clínica São Lucas:<br/><em ref={meetingPhrase} className="weekly-meeting-phrase">onde a sua saúde encontra o melhor cuidado.</em></h2></div></div>
     <div className="weekly-schedule-body">
-    <div className="weekly-caption"><span className="eyebrow">AGENDA SEMANAL</span>{days.length > 0 && <h3>{days[0].label} <span>—</span> {days[6].label}<small>{schedule.weekStart.slice(0, 4)}</small></h3>}</div>
+    <div className="weekly-caption"><span className="eyebrow">AGENDA SEMANAL</span>{days.length > 0 && <h3>{days[0].label} <span>—</span> {days[6].label}<small>{days[0].iso.slice(0, 4) === days[6].iso.slice(0, 4) ? days[0].iso.slice(0, 4) : `${days[0].iso.slice(0, 4)}/${days[6].iso.slice(2, 4)}`}</small></h3>}</div>
     <div className="weekly-days">{days.map(day => {
       const isExpanded = Boolean(expandedDays[day.iso]);
       const visiblePeople = isExpanded ? day.people : day.people.slice(0, 2);

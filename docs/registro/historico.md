@@ -2,6 +2,12 @@
 
 Entradas mais novas no topo. Formato e regras em [`README.md`](README.md#como-registrar-uma-mudança-vale-para-codex-e-claude).
 
+## 2026-12-27 — Agenda de 28/12 a 02/01
+- Quem: Claude
+- Onde: branch `claude/project-thread-kckc3y` (PR) — aguardando aprovação do Vinícius.
+- O que mudou: agenda de segunda 28/12 a sábado 02/01/2027, na ordem enviada pelo Vinícius (`weekStart: '2026-12-27'`; domingo 27/12 e sexta 01/01, Ano-Novo, em `closedDays`). Nomes casados: Gisele → Giselle Skarlet, Dr. Marcelo → Marcelo Amaral, Dra Ilka → Ilka Gominho, Milena → Milena Carvalho, Joceana → Joceane Ramos, Dr. Eduardo → Eduardo Bastos, Louise → Louise Torres, Layane → Layane Barros, Itala → Ítala Freire, Ermita → Ermita Galdina, Silvana → Silvania de Melo, Ludmila → Ludmila Magalhães, Carolina → Carolline Carvalho, Elouisa → Eloisa Mello. No hero: Ilka (28/12) e Louise (29/12). `heroDoctorIds` não mudou. De 30/12 a 02/01 nenhum médico do hero atende, então aparece a fachada. Como a semana vira o ano, o ano ao lado do período passou a mostrar "2026/27" (antes mostraria só 2026).
+- Arquivos: `app/agenda/schedule.ts`, `app/agenda/WeeklySchedule.tsx`.
+
 ## 2026-12-22 — Cadastro de Thalline, Rodrigo Fonseca e Dra. Milena Carvalho
 - Quem: Claude
 - Onde: branch `claude/project-thread-ugpeqq` (PR) — aguardando aprovação do Vinícius. Saiu do branch da agenda 21-26/12 (PR #43) e inclui esse commit.
